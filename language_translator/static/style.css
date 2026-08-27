@@ -1,0 +1,180 @@
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --text: #1e293b;
+    --text-muted: #64748b;
+    --error: #dc2626;
+    --error-bg: #fef2f2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    margin: 0;
+    padding: 40px 16px;
+    color: var(--text);
+}
+
+.container {
+    max-width: 720px;
+    margin: auto;
+    background: var(--card);
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin-top: 0;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.languages {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.languages > div {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: #fff;
+    font-size: 14px;
+}
+
+#swapButton {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+#swapButton:hover {
+    background: var(--bg);
+}
+
+textarea {
+    width: 100%;
+    height: 140px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    resize: vertical;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.char-count {
+    text-align: right;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+    margin-bottom: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.15s ease;
+}
+
+#translateButton {
+    width: 100%;
+    background: var(--primary);
+    color: #fff;
+}
+
+#translateButton:hover {
+    background: var(--primary-dark);
+}
+
+#translateButton:disabled {
+    background: #93c5fd;
+    cursor: not-allowed;
+}
+
+.error-box {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background: var(--error-bg);
+    color: var(--error);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.result-box {
+    margin-top: 20px;
+    padding: 18px;
+    background: var(--bg);
+    border-radius: 10px;
+    min-height: 70px;
+}
+
+.result-box h3 {
+    margin: 0 0 8px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+}
+
+#result {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.buttons button {
+    background: #fff;
+    border: 1px solid var(--border);
+    color: var(--text);
+    margin: 0 6px;
+}
+
+.buttons button:hover {
+    background: var(--bg);
+}
